@@ -1,0 +1,44 @@
+{
+  "validation": {
+    "J_uncontrolled": 0.06319296900006187,
+    "J_uncontrolled_stored": 0.06319296900006403,
+    "J_direct": 0.011015456261375104,
+    "J_direct_stored": 0.011015456261375357
+  },
+  "linearity": {
+    "measure": "||Z(u) - 2 Z(u/2)|| / ||Z(u)||, Z(u) = xi^u - xi^0",
+    "test_inputs": {
+      "n": 100,
+      "max": 2.5471908797758284e-05,
+      "median": 6.6604246971453575e-06
+    },
+    "control_of_direct_method": 5.552320212950694e-06
+  },
+  "computed_controls": {
+    "test_rel_L2_error_control_part": 0.021528661126403986,
+    "test_rel_L2_error_state": 0.016335597055667932,
+    "delays": {
+      "0.0": {
+        "rel_L2_error_state": 0.06246258643804271,
+        "rel_L2_error_control_part": 0.020563476487209808,
+        "norm_control_part_over_state": 3.037549923861053,
+        "norm_uncontrolled_over_controlled": 3.5735995017990825,
+        "predicted_cost_below_verified": 0.010315959884717452
+      },
+      "0.1": {
+        "rel_L2_error_state": 0.06331682078770255,
+        "rel_L2_error_control_part": 0.020926108196499028,
+        "norm_control_part_over_state": 3.025733222496459,
+        "norm_uncontrolled_over_controlled": 3.56051404063175,
+        "predicted_cost_below_verified": 0.011790826986105452
+      },
+      "0.3": {
+        "rel_L2_error_state": 0.06305146603597592,
+        "rel_L2_error_control_part": 0.021061925246324262,
+        "norm_control_part_over_state": 2.993623104183208,
+        "norm_uncontrolled_over_controlled": 3.5256189826146205,
+        "predicted_cost_below_verified": 0.011349157220202244
+      }
+    }
+  }
+}
