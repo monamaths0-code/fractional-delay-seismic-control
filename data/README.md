@@ -23,6 +23,8 @@ All files are plain CSV with a header row. Values are dimensionless model units 
 | `table_robustness_elcentro.csv` | Table 9 | ε, ‖ϖ¹ − ϖ²‖, state gap, ratio, bound Λ_ϖ‖ϖ¹ − ϖ²‖ |
 | `table_value_function_elcentro.csv` | Corollary 5.5 test | V(ϖ¹), V(ϖ²), difference, disturbance gap |
 | `table_order_peaks.csv` | Figure 4(b) | ϱ (17 values in [1.1, 1.9]), peak midpoint displacement, L² energy norm |
+| `table_refined_gain_elcentro.csv` | Table 10 | γ₂, gains of Theorems 4.4 and 4.6, Π₁, Π₂, refined γ₂ and gain, computed ratios, for Θ = 15 and Θ = 101 |
+| `table_operator_surrogate_elcentro.csv` | Table 11 | control delay κ, cost predicted by the DeepONet, cost verified with ABM, reduction, peak, cost with ABM in the loop |
 
 ### Curves of the figures
 
@@ -43,3 +45,6 @@ The midpoint is w = 0.492 (the grid point closest to 1/2 on the 64-point midpoin
 | File | Article | Content |
 |---|---|---|
 | `../results/revision_checks.json` | Section 6.6, Tables 5, 6, 8 | grid convergence in time and space, fPINN error against the converged reference, full-domain fPINN loss, effect of the nonlocal condition, time to reach a target cost |
+| `../results/conservatism_checks.json` | Section 6.8, Table 10 | largest final time under (H5), kernel norm and constants Π₁, Π₂, gains, computed ratios for Θ = 15 and for the complete record |
+| `../results/operator_surrogate_test.json`, `../results/operator_surrogate_controls.npz` | Section 6.9, Table 11 | DeepONet accuracy, costs for the three delays (predicted and verified with ABM), timings, computed controls |
+| `../results/surrogate_checks.json` | Section 6.9 | deviation of the control-to-state map from linearity (100 test inputs, control of the direct method); error of the control-induced part at the computed controls; gap between predicted and verified costs |
