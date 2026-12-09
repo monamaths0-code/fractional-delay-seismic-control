@@ -33,7 +33,7 @@ ax.add_patch(FancyArrowPatch((0.22, -0.49), (0.40, -0.49), arrowstyle="<|-|>", m
 ax.text(0.43, -0.52, r"ground acceleration $\varpi(t)$", color=RED, fontsize=10)
 ax.text(-0.11, 0.08, r"$\xi(t,0)=0$", fontsize=9, color=GREY)
 ax.text(0.95, 0.08, r"$\xi(t,1)=0$", fontsize=9, color=GREY)
-ax.text(0.72, 0.28, r"$-\zeta\tanh\,\xi(t-\tau,w)$", fontsize=9, color=GREY)
+ax.text(0.72, 0.28, r"$-c_J\tanh\,\xi(t-\tau,w)$", fontsize=9, color=GREY)   # c_J: restoring-force coefficient (key "zeta" in the code)
 ax.set_title(r"(a) viscoelastic structure on $w\in(0,1)$ with fixed ends", fontsize=9)
 
 # (b) spatial profiles
